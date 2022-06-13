@@ -1,0 +1,10 @@
+### 1.[配置](https://github.com/hairyOwl/MyWikiRepo/wiki/1.1-%E6%90%AD%E5%BB%BA%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE)
+ - 环境配置
+ - 日志优化(Logback)
+ - 集成热部署
+### 2.[数据库,持久层，初识接口](https://github.com/hairyOwl/MyWikiRepo/wiki/1.2-%E6%95%B0%E6%8D%AE%E5%BA%93,%E6%8C%81%E4%B9%85%E5%B1%82%EF%BC%8C%E5%88%9D%E8%AF%86%E6%8E%A5%E5%8F%A3)
+ - 项目数据库创建与配置
+ - Mybatis
+    -集成使用 Mybatis
+    -集成Mybatis Generator
+ - 开发电子书列表接口
